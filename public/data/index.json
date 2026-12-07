@@ -1,6 +1,42 @@
 {
  "runs": [
   {
+   "id": "2026-12-07T13-37Z",
+   "startedAt": "2026-12-07T13:37:56.366Z",
+   "origin": "data-centre",
+   "engines": [
+    {
+     "id": "chromium",
+     "version": "158.0.8127.107"
+    },
+    {
+     "id": "lightpanda",
+     "version": "1.0.7"
+    },
+    {
+     "id": "obscura",
+     "version": "v0.2.8"
+    },
+    {
+     "id": "kitesurf",
+     "version": "hosted"
+    },
+    {
+     "id": "moli",
+     "version": "v1.1.30"
+    }
+   ],
+   "siteCount": 124,
+   "siteList": "dfa25b64",
+   "passRates": {
+    "moli": 0.8220338983050848,
+    "kitesurf": 0.7966101694915254,
+    "lightpanda": 0.788135593220339,
+    "chromium": 0.788135593220339,
+    "obscura": 0.7796610169491526
+   }
+  },
+  {
    "id": "2026-12-06T12-01Z",
    "startedAt": "2026-12-06T12:01:43.362Z",
    "origin": "data-centre",

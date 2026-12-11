@@ -1,6 +1,6 @@
 {
   "chromium": { "version": "stable" },
-  "lightpanda": { "version": "1.0.7" },
+  "lightpanda": { "version": "1.0.8" },
   "obscura": { "version": "v0.2.9" },
   "kitesurf": { "version": "endpoint" },
   "moli": { "version": "v1.1.31" }

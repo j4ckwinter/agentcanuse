@@ -1368,7 +1368,7 @@
    "linkCount": 87,
    "durationMs": 1704,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/arxiv.webp",
+   "shot": null,
    "tree": {
     "nodes": 543,
     "controls": 87,
@@ -1591,7 +1591,7 @@
    "linkCount": 165,
    "durationMs": 1908,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/bbc-news.webp",
+   "shot": null,
    "tree": {
     "nodes": 1219,
     "controls": 123,
@@ -1669,7 +1669,7 @@
    "linkCount": 0,
    "durationMs": 1671,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/archive-org.webp",
+   "shot": null,
    "tree": {
     "nodes": 114,
     "controls": 24,
@@ -1746,7 +1746,7 @@
    "linkCount": 95,
    "durationMs": 3247,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/youtube.webp",
+   "shot": null,
    "tree": {
     "nodes": 792,
     "controls": 61,
@@ -1772,7 +1772,7 @@
    "linkCount": 0,
    "durationMs": 1908,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/zillow.webp",
+   "shot": null,
    "tree": {
     "nodes": 17,
     "controls": 0,
@@ -1825,7 +1825,7 @@
    "linkCount": 0,
    "durationMs": 1728,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/ebay.webp",
+   "shot": null,
    "tree": {
     "nodes": 21,
     "controls": 0,
@@ -1851,7 +1851,7 @@
    "linkCount": 163,
    "durationMs": 2353,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/airbnb.webp",
+   "shot": null,
    "tree": {
     "nodes": 468,
     "controls": 80,
@@ -1877,7 +1877,7 @@
    "linkCount": 265,
    "durationMs": 1753,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/booking.webp",
+   "shot": null,
    "tree": {
     "nodes": 1366,
     "controls": 175,
@@ -2007,7 +2007,7 @@
    "linkCount": 191,
    "durationMs": 2240,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/hn-algolia.webp",
+   "shot": null,
    "tree": {
     "nodes": 1372,
     "controls": 203,
@@ -2060,7 +2060,7 @@
    "linkCount": 2,
    "durationMs": 1731,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/amazon.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 3,
@@ -2085,7 +2085,7 @@
    "linkCount": 2,
    "durationMs": 1909,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/apnews.webp",
+   "shot": null,
    "tree": {
     "nodes": 31,
     "controls": 2,
@@ -2162,7 +2162,7 @@
    "linkCount": 0,
    "durationMs": 1568,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/argos.webp",
+   "shot": null,
    "tree": {
     "nodes": 12,
     "controls": 0,
@@ -2188,7 +2188,7 @@
    "linkCount": 205,
    "durationMs": 5278,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/ars.webp",
+   "shot": null,
    "tree": {
     "nodes": 1289,
     "controls": 153,
@@ -2213,7 +2213,7 @@
    "linkCount": 0,
    "durationMs": 1564,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/asos.webp",
+   "shot": null,
    "tree": {
     "nodes": 12,
     "controls": 0,
@@ -2284,7 +2284,7 @@
    "linkCount": 283,
    "durationMs": 2285,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/bbc-sport.webp",
+   "shot": null,
    "tree": {
     "nodes": 2573,
     "controls": 233,
@@ -2329,7 +2329,7 @@
    "linkCount": 2,
    "durationMs": 1931,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/britannica.webp",
+   "shot": null,
    "tree": {
     "nodes": 30,
     "controls": 2,
@@ -2355,7 +2355,7 @@
    "linkCount": 76,
    "durationMs": 12786,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/canada.webp",
+   "shot": null,
    "tree": {
     "nodes": 626,
     "controls": 78,
@@ -2433,7 +2433,7 @@
    "linkCount": 0,
    "durationMs": 1542,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/cnn.webp",
+   "shot": null,
    "tree": {
     "nodes": 4,
     "controls": 0,
@@ -2458,7 +2458,7 @@
    "linkCount": 2,
    "durationMs": 1920,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/codepen.webp",
+   "shot": null,
    "tree": {
     "nodes": 30,
     "controls": 2,
@@ -2484,7 +2484,7 @@
    "linkCount": 59,
    "durationMs": 1690,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/crates.webp",
+   "shot": null,
    "tree": {
     "nodes": 633,
     "controls": 65,
@@ -2536,7 +2536,7 @@
    "linkCount": 380,
    "durationMs": 2006,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/devto.webp",
+   "shot": null,
    "tree": {
     "nodes": 1772,
     "controls": 336,
@@ -2607,7 +2607,7 @@
    "linkCount": 118,
    "durationMs": 3680,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/docker-hub.webp",
+   "shot": null,
    "tree": {
     "nodes": 2112,
     "controls": 129,
@@ -2710,7 +2710,7 @@
    "linkCount": 1,
    "durationMs": 2011,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/expedia.webp",
+   "shot": null,
    "tree": {
     "nodes": 24,
     "controls": 1,
@@ -2761,7 +2761,7 @@
    "linkCount": 9,
    "durationMs": 1973,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/ft.webp",
+   "shot": null,
    "tree": {
     "nodes": 103,
     "controls": 9,
@@ -2969,7 +2969,7 @@
    "linkCount": 251,
    "durationMs": 7328,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/independent.webp",
+   "shot": null,
    "tree": {
     "nodes": 1750,
     "controls": 261,
@@ -3021,7 +3021,7 @@
    "linkCount": 67,
    "durationMs": 3130,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/kaggle.webp",
+   "shot": null,
    "tree": {
     "nodes": 847,
     "controls": 76,
@@ -3047,7 +3047,7 @@
    "linkCount": 333,
    "durationMs": 1592,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/khan.webp",
+   "shot": null,
    "tree": {
     "nodes": 3063,
     "controls": 344,
@@ -3073,7 +3073,7 @@
    "linkCount": 993,
    "durationMs": 1839,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/kubernetes.webp",
+   "shot": null,
    "tree": {
     "nodes": 841,
     "controls": 68,
@@ -3125,7 +3125,7 @@
    "linkCount": 1,
    "durationMs": 1657,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/medium.webp",
+   "shot": null,
    "tree": {
     "nodes": 56,
     "controls": 2,
@@ -3150,7 +3150,7 @@
    "linkCount": 2,
    "durationMs": 1986,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/merriam-webster.webp",
+   "shot": null,
    "tree": {
     "nodes": 31,
     "controls": 2,
@@ -3202,7 +3202,7 @@
    "linkCount": 147,
    "durationMs": 2240,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/monzo.webp",
+   "shot": null,
    "tree": {
     "nodes": 27,
     "controls": 4,
@@ -3332,7 +3332,7 @@
    "linkCount": 140,
    "durationMs": 3809,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/nature.webp",
+   "shot": null,
    "tree": {
     "nodes": 35,
     "controls": 4,
@@ -3539,7 +3539,7 @@
    "linkCount": 0,
    "durationMs": 2221,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/paypal.webp",
+   "shot": null,
    "tree": {
     "nodes": 3,
     "controls": 0,
@@ -3590,7 +3590,7 @@
    "linkCount": 2,
    "durationMs": 1938,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/producthunt.webp",
+   "shot": null,
    "tree": {
     "nodes": 31,
     "controls": 2,
@@ -3770,7 +3770,7 @@
    "linkCount": 0,
    "durationMs": 1915,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/skyscanner.webp",
+   "shot": null,
    "tree": {
     "nodes": 30,
     "controls": 0,
@@ -3874,7 +3874,7 @@
    "linkCount": 326,
    "durationMs": 2500,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/steam.webp",
+   "shot": null,
    "tree": {
     "nodes": 2851,
     "controls": 255,
@@ -3900,7 +3900,7 @@
    "linkCount": 190,
    "durationMs": 2131,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/stripe.webp",
+   "shot": null,
    "tree": {
     "nodes": 1635,
     "controls": 199,
@@ -4024,7 +4024,7 @@
    "linkCount": 309,
    "durationMs": 4673,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/techcrunch.webp",
+   "shot": null,
    "tree": {
     "nodes": 2065,
     "controls": 237,
@@ -4049,7 +4049,7 @@
    "linkCount": 0,
    "durationMs": 1552,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/tesco.webp",
+   "shot": null,
    "tree": {
     "nodes": 12,
     "controls": 0,
@@ -4146,7 +4146,7 @@
    "linkCount": 508,
    "durationMs": 6722,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/verge.webp",
+   "shot": null,
    "tree": {
     "nodes": 3673,
     "controls": 355,
@@ -4250,7 +4250,7 @@
    "linkCount": 148,
    "durationMs": 22174,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/weather-com.webp",
+   "shot": null,
    "tree": {
     "nodes": 1427,
     "controls": 145,
@@ -4302,7 +4302,7 @@
    "linkCount": 179,
    "durationMs": 8013,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/wired.webp",
+   "shot": null,
    "tree": {
     "nodes": 1789,
     "controls": 207,
@@ -4355,7 +4355,7 @@
    "linkCount": 63,
    "durationMs": 2322,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/chromium/wolfram.webp",
+   "shot": null,
    "tree": {
     "nodes": 410,
     "controls": 76,
@@ -4549,7 +4549,7 @@
    "linkCount": 0,
    "durationMs": 1528,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/arxiv.webp",
+   "shot": null,
    "tree": {
     "nodes": 12,
     "controls": 0,
@@ -4778,7 +4778,7 @@
    "linkCount": 165,
    "durationMs": 1714,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/bbc-news.webp",
+   "shot": null,
    "tree": {
     "nodes": 1233,
     "controls": 123,
@@ -4859,7 +4859,7 @@
    "linkCount": 0,
    "durationMs": 3643,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/archive-org.webp",
+   "shot": null,
    "tree": {
     "nodes": 802,
     "controls": 110,
@@ -4942,7 +4942,7 @@
    "linkCount": 4,
    "durationMs": 3347,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/youtube.webp",
+   "shot": null,
    "tree": {
     "nodes": 217,
     "controls": 13,
@@ -4968,7 +4968,7 @@
    "linkCount": 284,
    "durationMs": 2549,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/zillow.webp",
+   "shot": null,
    "tree": {
     "nodes": 872,
     "controls": 81,
@@ -5021,7 +5021,7 @@
    "linkCount": 0,
    "durationMs": 1751,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/ebay.webp",
+   "shot": null,
    "tree": {
     "nodes": 19,
     "controls": 0,
@@ -5047,7 +5047,7 @@
    "linkCount": 219,
    "durationMs": 2590,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/airbnb.webp",
+   "shot": null,
    "tree": {
     "nodes": 2480,
     "controls": 275,
@@ -5076,7 +5076,7 @@
    "linkCount": 241,
    "durationMs": 1732,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/booking.webp",
+   "shot": null,
    "tree": {
     "nodes": 2429,
     "controls": 257,
@@ -5218,7 +5218,7 @@
    "linkCount": 191,
    "durationMs": 8741,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/hn-algolia.webp",
+   "shot": null,
    "tree": {
     "nodes": 1249,
     "controls": 204,
@@ -5274,7 +5274,7 @@
    "linkCount": 2,
    "durationMs": 1692,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/amazon.webp",
+   "shot": null,
    "tree": {
     "nodes": 62,
     "controls": 3,
@@ -5299,7 +5299,7 @@
    "linkCount": 2,
    "durationMs": 1637,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/apnews.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 2,
@@ -5382,7 +5382,7 @@
    "linkCount": 0,
    "durationMs": 1797,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/argos.webp",
+   "shot": null,
    "tree": {
     "nodes": 7,
     "controls": 0,
@@ -5408,7 +5408,7 @@
    "linkCount": 205,
    "durationMs": 3485,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/ars.webp",
+   "shot": null,
    "tree": {
     "nodes": 2697,
     "controls": 198,
@@ -5436,7 +5436,7 @@
    "linkCount": 692,
    "durationMs": 2489,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/asos.webp",
+   "shot": null,
    "tree": {
     "nodes": 1220,
     "controls": 135,
@@ -5510,7 +5510,7 @@
    "linkCount": 283,
    "durationMs": 1680,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/bbc-sport.webp",
+   "shot": null,
    "tree": {
     "nodes": 3953,
     "controls": 233,
@@ -5540,7 +5540,7 @@
    "linkCount": 107,
    "durationMs": 4128,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/bestbuy.webp",
+   "shot": null,
    "tree": {
     "nodes": 726,
     "controls": 107,
@@ -5565,7 +5565,7 @@
    "linkCount": 2,
    "durationMs": 1637,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/britannica.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 2,
@@ -5591,7 +5591,7 @@
    "linkCount": 76,
    "durationMs": 1794,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/canada.webp",
+   "shot": null,
    "tree": {
     "nodes": 861,
     "controls": 84,
@@ -5672,7 +5672,7 @@
    "linkCount": 566,
    "durationMs": 3050,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/cnn.webp",
+   "shot": null,
    "tree": {
     "nodes": 3,
     "controls": 0,
@@ -5697,7 +5697,7 @@
    "linkCount": 2,
    "durationMs": 1705,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/codepen.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 2,
@@ -5723,7 +5723,7 @@
    "linkCount": 59,
    "durationMs": 1760,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/crates.webp",
+   "shot": null,
    "tree": {
     "nodes": 756,
     "controls": 69,
@@ -5781,7 +5781,7 @@
    "linkCount": 0,
    "durationMs": 1526,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/devto.webp",
+   "shot": null,
    "tree": {
     "nodes": 1,
     "controls": 0,
@@ -5855,7 +5855,7 @@
    "linkCount": 116,
    "durationMs": 2097,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/docker-hub.webp",
+   "shot": null,
    "tree": {
     "nodes": 1647,
     "controls": 126,
@@ -5961,7 +5961,7 @@
    "linkCount": 1,
    "durationMs": 2214,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/expedia.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 1,
@@ -6015,7 +6015,7 @@
    "linkCount": 9,
    "durationMs": 1633,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/ft.webp",
+   "shot": null,
    "tree": {
     "nodes": 67,
     "controls": 9,
@@ -6241,7 +6241,7 @@
    "linkCount": 222,
    "durationMs": 4018,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/independent.webp",
+   "shot": null,
    "tree": {
     "nodes": 1360,
     "controls": 213,
@@ -6299,7 +6299,7 @@
    "linkCount": 67,
    "durationMs": 2511,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/kaggle.webp",
+   "shot": null,
    "tree": {
     "nodes": 716,
     "controls": 76,
@@ -6325,7 +6325,7 @@
    "linkCount": 951,
    "durationMs": 1644,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/khan.webp",
+   "shot": null,
    "tree": {
     "nodes": 6068,
     "controls": 965,
@@ -6354,7 +6354,7 @@
    "linkCount": 993,
    "durationMs": 1694,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/kubernetes.webp",
+   "shot": null,
    "tree": {
     "nodes": 7833,
     "controls": 1874,
@@ -6409,7 +6409,7 @@
    "linkCount": 2,
    "durationMs": 1617,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/medium.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 2,
@@ -6434,7 +6434,7 @@
    "linkCount": 2,
    "durationMs": 1651,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/merriam-webster.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 2,
@@ -6489,7 +6489,7 @@
    "linkCount": 147,
    "durationMs": 3273,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/monzo.webp",
+   "shot": null,
    "tree": {
     "nodes": 25,
     "controls": 4,
@@ -6631,7 +6631,7 @@
    "linkCount": 1,
    "durationMs": 1574,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/nature.webp",
+   "shot": null,
    "tree": {
     "nodes": 32,
     "controls": 1,
@@ -6859,7 +6859,7 @@
    "linkCount": 0,
    "durationMs": 1621,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/paypal.webp",
+   "shot": null,
    "tree": {
     "nodes": 2,
     "controls": 0,
@@ -6910,7 +6910,7 @@
    "linkCount": 2,
    "durationMs": 1618,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/producthunt.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 2,
@@ -7102,7 +7102,7 @@
    "linkCount": 0,
    "durationMs": 1787,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/skyscanner.webp",
+   "shot": null,
    "tree": {
     "nodes": 19,
     "controls": 0,
@@ -7209,7 +7209,7 @@
    "linkCount": 326,
    "durationMs": 2062,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/steam.webp",
+   "shot": null,
    "tree": {
     "nodes": 3331,
     "controls": 276,
@@ -7238,7 +7238,7 @@
    "linkCount": 190,
    "durationMs": 2370,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/stripe.webp",
+   "shot": null,
    "tree": {
     "nodes": 1294,
     "controls": 218,
@@ -7368,7 +7368,7 @@
    "linkCount": 311,
    "durationMs": 2877,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/techcrunch.webp",
+   "shot": null,
    "tree": {
     "nodes": 3808,
     "controls": 283,
@@ -7396,7 +7396,7 @@
    "linkCount": 10,
    "durationMs": 2099,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/tesco.webp",
+   "shot": null,
    "tree": {
     "nodes": 233,
     "controls": 13,
@@ -7496,7 +7496,7 @@
    "linkCount": 506,
    "durationMs": 4575,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/verge.webp",
+   "shot": null,
    "tree": {
     "nodes": 4326,
     "controls": 458,
@@ -7612,7 +7612,7 @@
    "linkCount": 138,
    "durationMs": 2835,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/weather-com.webp",
+   "shot": null,
    "tree": {
     "nodes": 1468,
     "controls": 155,
@@ -7670,7 +7670,7 @@
    "linkCount": 184,
    "durationMs": 5989,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/wired.webp",
+   "shot": null,
    "tree": {
     "nodes": 1968,
     "controls": 209,
@@ -7726,7 +7726,7 @@
    "linkCount": 63,
    "durationMs": 2588,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/lightpanda/wolfram.webp",
+   "shot": null,
    "tree": {
     "nodes": 406,
     "controls": 76,
@@ -7923,7 +7923,7 @@
    "linkCount": 85,
    "durationMs": 1815,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/arxiv.webp",
+   "shot": null,
    "tree": {
     "nodes": 673,
     "controls": 85,
@@ -8229,7 +8229,7 @@
    "linkCount": 0,
    "durationMs": 1820,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/archive-org.webp",
+   "shot": null,
    "tree": {
     "nodes": 10,
     "controls": 0,
@@ -8312,7 +8312,7 @@
    "linkCount": 19,
    "durationMs": 5189,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/youtube.webp",
+   "shot": null,
    "tree": {
     "nodes": 122,
     "controls": 8,
@@ -8338,7 +8338,7 @@
    "linkCount": 0,
    "durationMs": 2995,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/zillow.webp",
+   "shot": null,
    "tree": {
     "nodes": 16,
     "controls": 0,
@@ -8390,7 +8390,7 @@
    "linkCount": 460,
    "durationMs": 4491,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/ebay.webp",
+   "shot": null,
    "tree": {
     "nodes": 1112,
     "controls": 106,
@@ -8417,7 +8417,7 @@
    "linkCount": 14,
    "durationMs": 2911,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/airbnb.webp",
+   "shot": null,
    "tree": {
     "nodes": 99,
     "controls": 13,
@@ -8576,7 +8576,7 @@
    "linkCount": 191,
    "durationMs": 2364,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/hn-algolia.webp",
+   "shot": null,
    "tree": {
     "nodes": 1246,
     "controls": 203,
@@ -8632,7 +8632,7 @@
    "linkCount": 174,
    "durationMs": 9380,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/amazon.webp",
+   "shot": null,
    "tree": {
     "nodes": 1727,
     "controls": 147,
@@ -8657,7 +8657,7 @@
    "linkCount": 2,
    "durationMs": 1673,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/apnews.webp",
+   "shot": null,
    "tree": {
     "nodes": 33,
     "controls": 2,
@@ -8740,7 +8740,7 @@
    "linkCount": 0,
    "durationMs": 1787,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/argos.webp",
+   "shot": null,
    "tree": {
     "nodes": 13,
     "controls": 0,
@@ -8766,7 +8766,7 @@
    "linkCount": 203,
    "durationMs": 9504,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/ars.webp",
+   "shot": null,
    "tree": {
     "nodes": 2979,
     "controls": 151,
@@ -8794,7 +8794,7 @@
    "linkCount": 693,
    "durationMs": 5649,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/asos.webp",
+   "shot": null,
    "tree": {
     "nodes": 1216,
     "controls": 133,
@@ -8889,7 +8889,7 @@
    "linkCount": 107,
    "durationMs": 11705,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/bestbuy.webp",
+   "shot": null,
    "tree": {
     "nodes": 747,
     "controls": 104,
@@ -8914,7 +8914,7 @@
    "linkCount": 2,
    "durationMs": 1704,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/britannica.webp",
+   "shot": null,
    "tree": {
     "nodes": 32,
     "controls": 2,
@@ -9015,7 +9015,7 @@
    "linkCount": 556,
    "durationMs": 28259,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/cnn.webp",
+   "shot": null,
    "tree": {
     "nodes": 6941,
     "controls": 352,
@@ -9040,7 +9040,7 @@
    "linkCount": 2,
    "durationMs": 1675,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/codepen.webp",
+   "shot": null,
    "tree": {
     "nodes": 33,
     "controls": 2,
@@ -9066,7 +9066,7 @@
    "linkCount": 59,
    "durationMs": 2981,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/crates.webp",
+   "shot": null,
    "tree": {
     "nodes": 775,
     "controls": 69,
@@ -9124,7 +9124,7 @@
    "linkCount": 382,
    "durationMs": 4501,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/devto.webp",
+   "shot": null,
    "tree": {
     "nodes": 3757,
     "controls": 336,
@@ -9201,7 +9201,7 @@
    "linkCount": 115,
    "durationMs": 3984,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/docker-hub.webp",
+   "shot": null,
    "tree": {
     "nodes": 1541,
     "controls": 125,
@@ -9307,7 +9307,7 @@
    "linkCount": 1,
    "durationMs": 2305,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/expedia.webp",
+   "shot": null,
    "tree": {
     "nodes": 29,
     "controls": 1,
@@ -9361,7 +9361,7 @@
    "linkCount": 9,
    "durationMs": 1706,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/ft.webp",
+   "shot": null,
    "tree": {
     "nodes": 69,
     "controls": 9,
@@ -9587,7 +9587,7 @@
    "linkCount": 251,
    "durationMs": 19868,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/independent.webp",
+   "shot": null,
    "tree": {
     "nodes": 1778,
     "controls": 260,
@@ -9645,7 +9645,7 @@
    "linkCount": 67,
    "durationMs": 3049,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/kaggle.webp",
+   "shot": null,
    "tree": {
     "nodes": 907,
     "controls": 89,
@@ -9671,7 +9671,7 @@
    "linkCount": 333,
    "durationMs": 3012,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/khan.webp",
+   "shot": null,
    "tree": {
     "nodes": 2147,
     "controls": 342,
@@ -9746,7 +9746,7 @@
    "linkCount": 2,
    "durationMs": 1660,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/medium.webp",
+   "shot": null,
    "tree": {
     "nodes": 33,
     "controls": 2,
@@ -9771,7 +9771,7 @@
    "linkCount": 2,
    "durationMs": 1685,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/merriam-webster.webp",
+   "shot": null,
    "tree": {
     "nodes": 33,
     "controls": 2,
@@ -9826,7 +9826,7 @@
    "linkCount": 147,
    "durationMs": 4572,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/monzo.webp",
+   "shot": null,
    "tree": {
     "nodes": 27,
     "controls": 4,
@@ -9968,7 +9968,7 @@
    "linkCount": 140,
    "durationMs": 3801,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/nature.webp",
+   "shot": null,
    "tree": {
     "nodes": 2359,
     "controls": 101,
@@ -10199,7 +10199,7 @@
    "linkCount": 0,
    "durationMs": 1779,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/paypal.webp",
+   "shot": null,
    "tree": {
     "nodes": 11,
     "controls": 0,
@@ -10250,7 +10250,7 @@
    "linkCount": 2,
    "durationMs": 1652,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/producthunt.webp",
+   "shot": null,
    "tree": {
     "nodes": 33,
     "controls": 2,
@@ -10442,7 +10442,7 @@
    "linkCount": 421,
    "durationMs": 3012,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/skyscanner.webp",
+   "shot": null,
    "tree": {
     "nodes": 572,
     "controls": 77,
@@ -10549,7 +10549,7 @@
    "linkCount": 326,
    "durationMs": 10433,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/steam.webp",
+   "shot": null,
    "tree": {
     "nodes": 3308,
     "controls": 256,
@@ -10578,7 +10578,7 @@
    "linkCount": 189,
    "durationMs": 2440,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/stripe.webp",
+   "shot": null,
    "tree": {
     "nodes": 1898,
     "controls": 195,
@@ -10708,7 +10708,7 @@
    "linkCount": 311,
    "durationMs": 18408,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/techcrunch.webp",
+   "shot": null,
    "tree": {
     "nodes": 3657,
     "controls": 240,
@@ -10736,7 +10736,7 @@
    "linkCount": 10,
    "durationMs": 1928,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/tesco.webp",
+   "shot": null,
    "tree": {
     "nodes": 319,
     "controls": 13,
@@ -10943,7 +10943,7 @@
    "linkCount": 82,
    "durationMs": 2520,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/weather-com.webp",
+   "shot": null,
    "tree": {
     "nodes": 761,
     "controls": 76,
@@ -11001,7 +11001,7 @@
    "linkCount": 177,
    "durationMs": 9210,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/wired.webp",
+   "shot": null,
    "tree": {
     "nodes": 2275,
     "controls": 220,
@@ -11057,7 +11057,7 @@
    "linkCount": 55,
    "durationMs": 2877,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/obscura/wolfram.webp",
+   "shot": null,
    "tree": {
     "nodes": 578,
     "controls": 68,
@@ -11254,7 +11254,7 @@
    "linkCount": 87,
    "durationMs": 3682,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/arxiv.webp",
+   "shot": null,
    "tree": {
     "nodes": 409,
     "controls": 87,
@@ -11486,7 +11486,7 @@
    "linkCount": 165,
    "durationMs": 17800,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/bbc-news.webp",
+   "shot": null,
    "tree": {
     "nodes": 1255,
     "controls": 123,
@@ -11567,7 +11567,7 @@
    "linkCount": 0,
    "durationMs": 9810,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/archive-org.webp",
+   "shot": null,
    "tree": {
     "nodes": 408,
     "controls": 110,
@@ -11650,7 +11650,7 @@
    "linkCount": 19,
    "durationMs": 8674,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/youtube.webp",
+   "shot": null,
    "tree": {
     "nodes": 121,
     "controls": 9,
@@ -11676,7 +11676,7 @@
    "linkCount": 272,
    "durationMs": 11013,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/zillow.webp",
+   "shot": null,
    "tree": {
     "nodes": 318,
     "controls": 63,
@@ -11729,7 +11729,7 @@
    "linkCount": 0,
    "durationMs": 3215,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/ebay.webp",
+   "shot": null,
    "tree": {
     "nodes": 20,
     "controls": 0,
@@ -11756,7 +11756,7 @@
    "linkCount": 15,
    "durationMs": 10300,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/airbnb.webp",
+   "shot": null,
    "tree": {
     "nodes": 132,
     "controls": 17,
@@ -11782,7 +11782,7 @@
    "linkCount": 321,
    "durationMs": 14438,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/booking.webp",
+   "shot": null,
    "tree": {
     "nodes": 3087,
     "controls": 267,
@@ -11925,7 +11925,7 @@
    "linkCount": 0,
    "durationMs": 3410,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/hn-algolia.webp",
+   "shot": null,
    "tree": {
     "nodes": 3,
     "controls": 0,
@@ -11980,7 +11980,7 @@
    "linkCount": 0,
    "durationMs": 3021,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/amazon.webp",
+   "shot": null,
    "tree": {
     "nodes": 3,
     "controls": 0,
@@ -12005,7 +12005,7 @@
    "linkCount": 0,
    "durationMs": 2553,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/apnews.webp",
+   "shot": null,
    "tree": {
     "nodes": 4,
     "controls": 0,
@@ -12088,7 +12088,7 @@
    "linkCount": 1061,
    "durationMs": 5427,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/argos.webp",
+   "shot": null,
    "tree": {
     "nodes": 4825,
     "controls": 1923,
@@ -12114,7 +12114,7 @@
    "linkCount": 210,
    "durationMs": 5453,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/ars.webp",
+   "shot": null,
    "tree": {
     "nodes": 1693,
     "controls": 153,
@@ -12142,7 +12142,7 @@
    "linkCount": 692,
    "durationMs": 7761,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/asos.webp",
+   "shot": null,
    "tree": {
     "nodes": 682,
     "controls": 131,
@@ -12216,7 +12216,7 @@
    "linkCount": 284,
    "durationMs": 11636,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/bbc-sport.webp",
+   "shot": null,
    "tree": {
     "nodes": 3966,
     "controls": 215,
@@ -12246,7 +12246,7 @@
    "linkCount": 137,
    "durationMs": 16454,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/bestbuy.webp",
+   "shot": null,
    "tree": {
     "nodes": 695,
     "controls": 100,
@@ -12271,7 +12271,7 @@
    "linkCount": 255,
    "durationMs": 9668,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/britannica.webp",
+   "shot": null,
    "tree": {
     "nodes": 697,
     "controls": 145,
@@ -12297,7 +12297,7 @@
    "linkCount": 75,
    "durationMs": 3487,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/canada.webp",
+   "shot": null,
    "tree": {
     "nodes": 419,
     "controls": 78,
@@ -12378,7 +12378,7 @@
    "linkCount": 560,
    "durationMs": 8366,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/cnn.webp",
+   "shot": null,
    "tree": {
     "nodes": 2721,
     "controls": 352,
@@ -12403,7 +12403,7 @@
    "linkCount": 65,
    "durationMs": 6819,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/codepen.webp",
+   "shot": null,
    "tree": {
     "nodes": 926,
     "controls": 66,
@@ -12429,7 +12429,7 @@
    "linkCount": 17,
    "durationMs": 4341,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/crates.webp",
+   "shot": null,
    "tree": {
     "nodes": 105,
     "controls": 22,
@@ -12484,7 +12484,7 @@
    "linkCount": 382,
    "durationMs": 6071,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/devto.webp",
+   "shot": null,
    "tree": {
     "nodes": 1871,
     "controls": 338,
@@ -12561,7 +12561,7 @@
    "linkCount": 0,
    "durationMs": 2131,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/docker-hub.webp",
+   "shot": null,
    "tree": {
     "nodes": 33,
     "controls": 2,
@@ -12664,7 +12664,7 @@
    "linkCount": 1,
    "durationMs": 8199,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/expedia.webp",
+   "shot": null,
    "tree": {
     "nodes": 26,
     "controls": 1,
@@ -12718,7 +12718,7 @@
    "linkCount": 9,
    "durationMs": 2775,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/ft.webp",
+   "shot": null,
    "tree": {
     "nodes": 63,
     "controls": 9,
@@ -12944,7 +12944,7 @@
    "linkCount": 222,
    "durationMs": 9006,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/independent.webp",
+   "shot": null,
    "tree": {
     "nodes": 1521,
     "controls": 213,
@@ -13003,7 +13003,7 @@
    "linkCount": 1,
    "durationMs": 7594,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/kaggle.webp",
+   "shot": null,
    "tree": {
     "nodes": 39,
     "controls": 4,
@@ -13029,7 +13029,7 @@
    "linkCount": 0,
    "durationMs": 3968,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/khan.webp",
+   "shot": null,
    "tree": {
     "nodes": 10,
     "controls": 0,
@@ -13055,7 +13055,7 @@
    "linkCount": 993,
    "durationMs": 4353,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/kubernetes.webp",
+   "shot": null,
    "tree": {
     "nodes": 474,
     "controls": 68,
@@ -13110,7 +13110,7 @@
    "linkCount": 1,
    "durationMs": 2360,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/medium.webp",
+   "shot": null,
    "tree": {
     "nodes": 48,
     "controls": 2,
@@ -13135,7 +13135,7 @@
    "linkCount": 145,
    "durationMs": 13649,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/merriam-webster.webp",
+   "shot": null,
    "tree": {
     "nodes": 1159,
     "controls": 100,
@@ -13190,7 +13190,7 @@
    "linkCount": 152,
    "durationMs": 5806,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/monzo.webp",
+   "shot": null,
    "tree": {
     "nodes": 1157,
     "controls": 122,
@@ -13332,7 +13332,7 @@
    "linkCount": 140,
    "durationMs": 7118,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/nature.webp",
+   "shot": null,
    "tree": {
     "nodes": 1102,
     "controls": 101,
@@ -13563,7 +13563,7 @@
    "linkCount": 32,
    "durationMs": 12297,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/paypal.webp",
+   "shot": null,
    "tree": {
     "nodes": 2367,
     "controls": 72,
@@ -13614,7 +13614,7 @@
    "linkCount": 383,
    "durationMs": 8101,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/producthunt.webp",
+   "shot": null,
    "tree": {
     "nodes": 2610,
     "controls": 460,
@@ -13806,7 +13806,7 @@
    "linkCount": 12,
    "durationMs": 14893,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/skyscanner.webp",
+   "shot": null,
    "tree": {
     "nodes": 443,
     "controls": 66,
@@ -13914,7 +13914,7 @@
    "linkCount": 235,
    "durationMs": 5352,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/steam.webp",
+   "shot": null,
    "tree": {
     "nodes": 453,
     "controls": 32,
@@ -13940,7 +13940,7 @@
    "linkCount": 5,
    "durationMs": 7177,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/stripe.webp",
+   "shot": null,
    "tree": {
     "nodes": 27,
     "controls": 6,
@@ -14067,7 +14067,7 @@
    "linkCount": 311,
    "durationMs": 10861,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/techcrunch.webp",
+   "shot": null,
    "tree": {
     "nodes": 1710,
     "controls": 239,
@@ -14095,7 +14095,7 @@
    "linkCount": 5,
    "durationMs": 26199,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/tesco.webp",
+   "shot": null,
    "tree": {
     "nodes": 59,
     "controls": 3,
@@ -14195,7 +14195,7 @@
    "linkCount": 502,
    "durationMs": 17539,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/verge.webp",
+   "shot": null,
    "tree": {
     "nodes": 3896,
     "controls": 348,
@@ -14311,7 +14311,7 @@
    "linkCount": 0,
    "durationMs": 10880,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/weather-com.webp",
+   "shot": null,
    "tree": {
     "nodes": 16,
     "controls": 2,
@@ -14366,7 +14366,7 @@
    "linkCount": 174,
    "durationMs": 9191,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/wired.webp",
+   "shot": null,
    "tree": {
     "nodes": 2202,
     "controls": 212,
@@ -14422,7 +14422,7 @@
    "linkCount": 63,
    "durationMs": 4655,
    "error": null,
-   "shot": "shots/2026-12-22T10-21Z/kitesurf/wolfram.webp",
+   "shot": null,
    "tree": {
     "nodes": 608,
     "controls": 76,
